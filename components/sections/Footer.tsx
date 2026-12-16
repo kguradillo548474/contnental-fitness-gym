@@ -1,0 +1,22 @@
+export function Footer() {
+  return (
+    <footer className="border-t border-border-subtle bg-page-bg py-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-6 md:flex-row md:justify-between lg:px-8">
+        {/* Logo */}
+        <a href="#" className="flex flex-col leading-none">
+          <span className="font-display text-[18px] font-black uppercase tracking-tight text-white">
+            CONTNENTAL
+          </span>
+          <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-text-secondary">
+            FITNESS GYM
+          </span>
+        </a>
+
+        {/* Copyright */}
+        <p className="text-[12px] text-text-muted">
+          &copy; 2026 Contnental Fitness Gym. Davao City.
+        </p>
+      </div>
+    </footer>
+  );
+}
